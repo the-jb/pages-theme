@@ -11,6 +11,14 @@ main {
   max-width: 660px;
   width: 100%;
   margin: 0 auto 1.5em;
+  font-family: "Google Sans", $font;
+  /* Body text in the text design of Google Sans (optical size 17, formerly Google Sans Text). */
+  p { font-variation-settings: "opsz" 17; }
+  /* Section titles with the tracking the Integral page uses for Google Sans (the global -0.03em
+     is set for the system fonts). */
+  h1 { letter-spacing: -0.015em; }
+  /* Bold text in the display design (optical size 18). */
+  strong { font-variation-settings: "opsz" 18; }
 }
 
 .site-banner {
